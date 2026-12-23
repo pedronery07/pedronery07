@@ -8,10 +8,9 @@
 
 ## 📝 About Me
 
-- 🎓 9th-semester Computer Engineering student at Insper, São Paulo (Brazil)
-- 🧩 Currently building my **Capstone project with Apex Systems**
-  - 📎 More details and write-ups on my **[portfolio →](https://pedronery.me)**
-- 🌱 Deepening my skills in **Data Science & Data Engineering**
+- 🎓 10th-semester Computer Engineering student at Insper, São Paulo (Brazil)
+- 🧩 Currently working at **[Klike.ai](https://klike.ai)**
+  - 📎 More details on my **[portfolio →](https://pedronery.me)**
 - 📫 Reach me at **pedronas1201@gmail.com**
 
 <!-- snake -->
